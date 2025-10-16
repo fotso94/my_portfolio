@@ -1,0 +1,18 @@
+{
+  "Changes": [
+    {
+      "Action": "UPSERT",
+      "ResourceRecordSet": {
+        "Name": "stephanefotso.zaynetechsolutions.com",
+        "Type": "CNAME",
+        "TTL": 300,
+        "ResourceRecords": [
+          {
+            "Value": "stephanefotso-portfolio.s3-website-us-east-1.amazonaws.com"
+          }
+        ]
+      }
+    }
+  ]
+}
+
